@@ -1,1 +1,1 @@
-# resource-utilization-tracker
+Team Resource Utilization Tracker: An Excel project that schedules team members across projects, flags overbooked weeks, and tracks utilization, availability and request turnaround (TAT). Uses SUMIFS, INDEX/MATCH, data validation, conditional formatting and charts. All data is fictional sample data.
